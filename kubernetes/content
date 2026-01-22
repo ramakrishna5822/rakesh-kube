@@ -2,3 +2,4 @@ pod
 nginx.yaml
 Replicaset
 ReplicationController
+DaemonSet
