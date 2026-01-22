@@ -3,3 +3,4 @@ nginx.yaml
 Replicaset
 ReplicationController
 DaemonSet
+StatefullSet
